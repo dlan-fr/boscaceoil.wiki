@@ -1,1 +1,1 @@
-* Application crash after exporting wav file
+* Sometimes the application crash after exporting wav file
